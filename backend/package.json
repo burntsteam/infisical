@@ -76,7 +76,7 @@
     "ts-node": {
       "diff": "^4.0.4"
     },
-    "hono": "^4.12.12",
+    "hono": "^4.13.23",
     "@hono/node-server": "^1.19.13",
     "vite": "^7.3.2",
     "@xmldom/xmldom": "^0.8.13",
@@ -84,7 +84,7 @@
     "tar": "^7.5.11",
     "flatted": "^3.4.2",
     "@octokit/request-error": "^5.1.1",
-    "fast-uri": "^3.1.2",
+    "fast-uri": "^3.1.9",
     "undici": "^7.24.0",
     "eslint-plugin-import": {
       "minimatch": "^3.1.2"
@@ -138,14 +138,14 @@
     "nodemon": "^3.1.14",
     "pino-pretty": "^10.2.3",
     "prompt-sync": "^4.2.0",
-    "react-email": "^5.0.6",
+    "react-email": "^6.11.18",
     "ts-node": "^10.9.2",
     "tsc-alias": "^1.8.8",
     "tsconfig-paths": "^4.2.0",
-    "tsup": "^8.5.0",
+    "tsup": "^9.0.0",
     "tsx": "^4.4.0",
     "typescript": "^5.3.2",
-    "vitest": "^3.0.6"
+    "vitest": "^4.1.11"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^3.0.68",
@@ -300,7 +300,7 @@
     "tweetnacl-util": "^0.15.1",
     "uuid": "^11.1.1",
     "winrm-client": "github:Infisical/winrm-client#v1.0.0",
-    "zod": "^3.22.4",
+    "zod": "^4.6.6",
     "zod-to-json-schema": "^3.24.5"
   }
 }
